@@ -4,8 +4,8 @@ const experience = [
   {
     company: "CheckingIn",
     role: "Product Manager",
-    period: "Apr 2025 – Present",
-    current: true,
+    period: "Apr 2025 – Jul 2026",
+    current: false,
     description:
       "B2B SaaS care coordination and workflow platform supporting intake, referral, facility matching, and treatment pathway management.",
     bullets: [
