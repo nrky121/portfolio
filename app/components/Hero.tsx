@@ -54,7 +54,7 @@ export default function Hero() {
         {/* Stats row */}
         <div className="fade-up fade-up-delay-4 mt-10 pt-8 border-t border-white/10 flex w-full justify-between flex-wrap gap-4">
           {[
-            { value: "4+", label: "Years in Product" },
+            { value: "Close to 5", label: "Years in Product" },
             { value: "300+", label: "User Stories Shipped" },
             { value: "3", label: "Enterprise Platforms" },
             { value: "2", label: "Certifications" },

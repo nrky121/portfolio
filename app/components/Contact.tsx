@@ -69,7 +69,7 @@ export default function Contact() {
             </div>
 
             <p className="text-sm text-slate-400 mb-8 leading-relaxed">
-              PM at CheckingIn, actively exploring new opportunities.
+              Between roles, actively exploring new opportunities.
             </p>
 
             <div className="space-y-3">

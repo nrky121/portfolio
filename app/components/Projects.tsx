@@ -9,8 +9,8 @@ const projects = [
     label: "Side Project",
     featured: true,
     title: "Closetrack",
-    tagline: "Built an AI-powered follow-up agent for BC notaries from discovery to live deployment in 2 weeks. Conducted customer discovery interviews with practicing notaries, identified a real gap in document tracking across 15 to 40 active files, and shipped a working product. Demonstrates end-to-end product ownership: problem validation, requirements, build, and deployment.",
-    tech: ["Agent-as-a-Service", "AI", "Gmail OAuth", "Supabase", "React", "Vite", "Customer Discovery", "0 to 1 Product"],
+    tagline: "Built an AI-directed product for BC notaries. Started with a Gmail-monitoring follow-up agent, then grew into a full second workflow with real payments infrastructure.\n\nRan customer discovery first. Found a real gap: notaries tracking 15 to 40 active files manually across scattered email threads. Directed the AI-assisted build with Claude Code, defining behavior rules myself, including a hard line against false-positive follow-ups, and reviewing every output.\n\nLater expanded into notarial services with a full billing feature: itemized Stripe invoicing, dual payment paths, an append-only audit trail, and a reconciliation dashboard with automated exceptions detection. Found and fixed real production bugs through live testing.\n\nEnd-to-end ownership: discovery, requirements, technical direction, iteration.",
+    tech: ["Agent-as-a-Service", "AI", "Gmail OAuth", "Supabase", "React", "Vite", "Stripe", "Billing & Invoicing", "Customer Discovery", "0 to 1 Product"],
     liveUrl: "https://notary-rosy.vercel.app",
     summary:
       "The problem was not that notaries did not know what to do. It was that they had no time to do it.",
@@ -197,7 +197,11 @@ export default function Projects() {
                     <h3 className="text-xl font-bold text-[#0F172A] mb-2">
                       {project.title}
                     </h3>
-                    <p className="text-sm text-[#64748B] leading-relaxed">{project.tagline}</p>
+                    {project.tagline.split("\n\n").map((para, i) => (
+                      <p key={i} className="text-sm text-[#64748B] leading-relaxed mt-2 first:mt-0">
+                        {para}
+                      </p>
+                    ))}
                   </div>
                   <div className="flex-shrink-0 mt-1">
                     <div
