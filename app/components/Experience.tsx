@@ -69,7 +69,7 @@ export default function Experience() {
 
           <div className="space-y-5">
             {experience.map((job, i) => (
-              <AnimateIn key={i} delay={i * 120}>
+              <AnimateIn key={i} delay={i * 100}>
               <div className="md:pl-10 relative">
                 {/* Timeline dot */}
                 <div className={`absolute left-0 top-3 w-[23px] h-[23px] rounded-full border-2 hidden md:flex items-center justify-center ${
@@ -129,7 +129,7 @@ export default function Experience() {
           </div>
         </div>
 
-        <AnimateIn delay={experience.length * 120}>
+        <AnimateIn delay={experience.length * 100}>
         <div className="mt-8 bg-white border border-[#E2E8F0] rounded-2xl p-5">
           <div className="flex items-center gap-3 mb-5">
             <div className="w-8 h-8 bg-[#EEF2FF] border border-[#C7D2FE] rounded-lg flex items-center justify-center text-[#4F6EF7]">

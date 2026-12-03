@@ -45,13 +45,13 @@ html {
 }
 
 .fade-up {
-  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.fade-up-delay-1 { animation-delay: 0.1s; opacity: 0; }
-.fade-up-delay-2 { animation-delay: 0.25s; opacity: 0; }
-.fade-up-delay-3 { animation-delay: 0.4s; opacity: 0; }
-.fade-up-delay-4 { animation-delay: 0.55s; opacity: 0; }
+.fade-up-delay-1 { animation-delay: 0.1s; }
+.fade-up-delay-2 { animation-delay: 0.2s; }
+.fade-up-delay-3 { animation-delay: 0.3s; }
+.fade-up-delay-4 { animation-delay: 0.4s; }
 
 .glow-blob {
   animation: subtlePulse 6s ease-in-out infinite;
@@ -98,17 +98,17 @@ html {
 
 /* Tap/click press feedback — works on touch and mouse alike. */
 .press-scale {
-  transition: transform 100ms ease;
+  transition: transform 150ms ease-out;
 }
 
 .press-scale:active {
-  transform: scale(0.97);
+  transform: scale(0.96);
 }
 
-/* Same idea, tuned for large elements (full-width cards) where 0.97 would
+/* Same idea, tuned for large elements (full-width cards) where 0.96 would
    read as a jarring shrink rather than a tap acknowledgment. */
 .press-scale-lg {
-  transition: transform 100ms ease;
+  transition: transform 150ms ease-out;
 }
 
 .press-scale-lg:active {
@@ -140,12 +140,12 @@ html {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  /* Press feedback is brief, in-place tap acknowledgment, not travel —
+     it stays even under reduced motion. Only movement is stripped below. */
   .fade-up,
   .scroll-fade,
   .glow-blob,
   .hover-lift,
-  .press-scale,
-  .press-scale-lg,
   .nav-link::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
@@ -157,9 +157,7 @@ html {
     transform: none !important;
   }
 
-  .hover-lift:hover,
-  .press-scale:active,
-  .press-scale-lg:active {
+  .hover-lift:hover {
     transform: none !important;
   }
 }
