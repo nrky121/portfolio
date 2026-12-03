@@ -152,7 +152,7 @@ export default function Projects() {
             <AnimateIn key={project.id} delay={index * 100}>
             <div
               id={project.id}
-              className={`border rounded-2xl overflow-hidden transition-all duration-300 ${
+              className={`hover-lift border rounded-2xl overflow-hidden transition-[border-color,box-shadow] duration-300 ${
                 expanded === project.id
                   ? "border-[#4F6EF7] shadow-lg shadow-[#4F6EF7]/10"
                   : "border-[#E2E8F0] hover:border-[#C7D2FE] hover:shadow-md"
@@ -176,7 +176,7 @@ export default function Projects() {
                     });
                   }
                 }}
-                className="w-full text-left p-7 transition-colors"
+                className="press-scale-lg w-full text-left p-7 transition-colors"
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1">
@@ -205,7 +205,7 @@ export default function Projects() {
                   </div>
                   <div className="flex-shrink-0 mt-1">
                     <div
-                      className={`w-8 h-8 flex items-center justify-center rounded-full border transition-all duration-300 ${
+                      className={`w-8 h-8 flex items-center justify-center rounded-full border transition-[background-color,border-color,color,transform] duration-300 ${
                         expanded === project.id
                           ? "border-[#4F6EF7] bg-[#4F6EF7] text-white rotate-180"
                           : "border-[#E2E8F0] text-[#94A3B8]"
@@ -240,7 +240,7 @@ export default function Projects() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-block text-xs font-medium text-[#64748B] border border-[#E2E8F0] px-3 py-1.5 rounded-lg hover:border-[#4F6EF7] hover:text-[#4F6EF7] transition-colors duration-200"
+                      className="hover-lift press-scale inline-block text-xs font-medium text-[#64748B] border border-[#E2E8F0] px-3 py-1.5 rounded-lg hover:border-[#4F6EF7] hover:text-[#4F6EF7] transition-colors duration-200"
                     >
                       View Live ↗
                     </a>

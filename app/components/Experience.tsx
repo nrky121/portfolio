@@ -85,7 +85,7 @@ export default function Experience() {
                   )}
                 </div>
 
-                <div className="bg-white border border-[#E2E8F0] rounded-2xl p-5 hover:border-[#C7D2FE] hover:shadow-md transition-all duration-200">
+                <div className="bg-white border border-[#E2E8F0] rounded-2xl p-5 hover:border-[#C7D2FE] hover:shadow-md transition-[border-color,box-shadow] duration-200">
                   <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
                     <div>
                       <div className="flex items-center gap-3 mb-1">

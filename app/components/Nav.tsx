@@ -35,7 +35,7 @@ export default function Nav() {
             <li key={link.href}>
               <a
                 href={link.href}
-                className={`text-sm font-medium transition-colors duration-200 ${
+                className={`nav-link press-scale inline-block text-sm font-medium transition-colors duration-200 ${
                   scrolled
                     ? "text-[#64748B] hover:text-[#0F172A]"
                     : "text-[#94a3b8] hover:text-white"

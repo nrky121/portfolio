@@ -8,6 +8,7 @@
   --muted: #64748B;
   --border: #E2E8F0;
   --card: #FFFFFF;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 @theme inline {
@@ -74,11 +75,91 @@ html {
 
 .scroll-fade {
   opacity: 0;
-  transform: translateY(22px);
-  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(14px);
+  transition: opacity 0.45s var(--ease-out), transform 0.45s var(--ease-out);
 }
 
 .scroll-fade.in-view {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Crisp hover lift — gated to devices with real hover (mouse/trackpad) so
+   touch taps never leave an element stuck in its hovered state. */
+@media (hover: hover) and (pointer: fine) {
+  .hover-lift {
+    transition: transform 140ms ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-3px);
+  }
+}
+
+/* Tap/click press feedback — works on touch and mouse alike. */
+.press-scale {
+  transition: transform 100ms ease;
+}
+
+.press-scale:active {
+  transform: scale(0.97);
+}
+
+/* Same idea, tuned for large elements (full-width cards) where 0.97 would
+   read as a jarring shrink rather than a tap acknowledgment. */
+.press-scale-lg {
+  transition: transform 100ms ease;
+}
+
+.press-scale-lg:active {
+  transform: scale(0.995);
+}
+
+/* Underline affordance for text links, gated the same way as hover-lift. */
+@media (hover: hover) and (pointer: fine) {
+  .nav-link {
+    position: relative;
+  }
+
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 150ms var(--ease-out);
+  }
+
+  .nav-link:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up,
+  .scroll-fade,
+  .glow-blob,
+  .hover-lift,
+  .press-scale,
+  .press-scale-lg,
+  .nav-link::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .fade-up,
+  .scroll-fade {
+    transform: none !important;
+  }
+
+  .hover-lift:hover,
+  .press-scale:active,
+  .press-scale-lg:active {
+    transform: none !important;
+  }
 }
