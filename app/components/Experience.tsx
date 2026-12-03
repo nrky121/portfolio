@@ -132,9 +132,9 @@ export default function Experience() {
         <AnimateIn delay={experience.length * 120}>
         <div className="mt-8 bg-white border border-[#E2E8F0] rounded-2xl p-5">
           <div className="flex items-center gap-3 mb-5">
-            <div className="w-8 h-8 bg-[#EEF2FF] border border-[#C7D2FE] rounded-lg flex items-center justify-center">
+            <div className="w-8 h-8 bg-[#EEF2FF] border border-[#C7D2FE] rounded-lg flex items-center justify-center text-[#4F6EF7]">
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                <path d="M7 1L8.5 5H13L9.5 7.5L11 11.5L7 9L3 11.5L4.5 7.5L1 5H5.5L7 1Z" fill="#4F6EF7"/>
+                <path d="M7 1L8.5 5H13L9.5 7.5L11 11.5L7 9L3 11.5L4.5 7.5L1 5H5.5L7 1Z" fill="currentColor"/>
               </svg>
             </div>
             <h3 className="text-sm font-bold text-[#0F172A] uppercase tracking-widest">

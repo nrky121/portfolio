@@ -30,8 +30,8 @@ export default function Contact() {
               >
                 <span className="w-11 h-11 flex items-center justify-center bg-white/10 group-hover:bg-[#4F6EF7] rounded-xl transition-colors border border-white/10 group-hover:border-[#4F6EF7]">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path d="M1 3h14v10H1V3z" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round"/>
-                    <path d="M1 3l7 5.5L15 3" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M1 3h14v10H1V3z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round"/>
+                    <path d="M1 3l7 5.5L15 3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
                 </span>
                 <div>
@@ -48,10 +48,10 @@ export default function Contact() {
               >
                 <span className="w-11 h-11 flex items-center justify-center bg-white/10 group-hover:bg-[#4F6EF7] rounded-xl transition-colors border border-white/10 group-hover:border-[#4F6EF7]">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <rect x="1" y="1" width="14" height="14" rx="2" stroke="currentColor" strokeWidth="1.2"/>
-                    <path d="M4 6v6M4 4v.5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round"/>
-                    <path d="M7 12V9c0-1.105.895-2 2-2s2 .895 2 2v3" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M7 6v1" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round"/>
+                    <rect x="1" y="1" width="14" height="14" rx="2" stroke="currentColor" strokeWidth="2"/>
+                    <path d="M4 6v6M4 4v.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
+                    <path d="M7 12V9c0-1.105.895-2 2-2s2 .895 2 2v3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M7 6v1" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
                   </svg>
                 </span>
                 <div>

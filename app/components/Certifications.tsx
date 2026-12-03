@@ -10,7 +10,7 @@ const certs = [
       <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
         <path
           d="M11 1L13.5 8H21L15 12.5L17.5 19.5L11 15L4.5 19.5L7 12.5L1 8H8.5L11 1Z"
-          fill="#4F6EF7"
+          fill="currentColor"
         />
       </svg>
     ),
@@ -22,8 +22,8 @@ const certs = [
     highlight: false,
     icon: (
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-        <rect x="2" y="3" width="16" height="14" rx="2" stroke="#64748B" strokeWidth="1.5" fill="none"/>
-        <path d="M6 8h8M6 11h5" stroke="#64748B" strokeWidth="1.5" strokeLinecap="round"/>
+        <rect x="2" y="3" width="16" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+        <path d="M6 8h8M6 11h5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
       </svg>
     ),
   },
@@ -52,8 +52,8 @@ export default function Certifications() {
                 }`}
               >
                 <div
-                  className={`w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 ${
-                    cert.highlight ? "bg-white shadow-sm" : "bg-white border border-[#E2E8F0]"
+                  className={`w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 border border-[#E2E8F0] ${
+                    cert.highlight ? "bg-white text-[#4F6EF7] shadow-sm" : "bg-white text-[#64748B]"
                   }`}
                 >
                   {cert.icon}

@@ -215,7 +215,7 @@ export default function Projects() {
                         <path
                           d="M1 1l5 5 5-5"
                           stroke="currentColor"
-                          strokeWidth="1.5"
+                          strokeWidth="2.5"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
@@ -260,7 +260,7 @@ export default function Projects() {
                       <img
                         src="/closetrack.gif"
                         alt="Closetrack agent demo"
-                        className="w-full max-h-[600px] object-contain rounded-xl"
+                        className="w-full max-h-[600px] object-contain rounded-xl outline outline-1 -outline-offset-1 outline-black/10"
                       />
                     </div>
                   )}
@@ -269,7 +269,7 @@ export default function Projects() {
                       <img
                         src="/cc.png"
                         alt="CareConnect screenshot"
-                        className="w-full rounded-xl"
+                        className="w-full rounded-xl outline outline-1 -outline-offset-1 outline-black/10"
                       />
                       <p className="mt-2 mb-4 text-xs text-[#94A3B8] text-center px-4">Community Documents view showing cross-system data aggregation across BC health authorities</p>
                     </div>
@@ -279,7 +279,7 @@ export default function Projects() {
                       <img
                         src="/crm1.gif"
                         alt="Simple CRM walkthrough"
-                        className="w-full rounded-xl"
+                        className="w-full rounded-xl outline outline-1 -outline-offset-1 outline-black/10"
                       />
                     </div>
                   )}
@@ -290,7 +290,7 @@ export default function Projects() {
                           <img
                             src={img.src}
                             alt={img.caption}
-                            className="w-full min-h-[300px] object-contain bg-[#F1F5F9] border border-[#E2E8F0]"
+                            className="w-full min-h-[300px] object-contain bg-[#F1F5F9] outline outline-1 -outline-offset-1 outline-black/10"
                           />
                           <p className="mt-2 mb-4 text-xs text-[#94A3B8] text-center px-4">{img.caption}</p>
                         </div>

@@ -36,11 +36,11 @@ export default function Hero() {
         <div className="fade-up fade-up-delay-4 flex flex-wrap items-center gap-4">
           <a
             href="#projects"
-            className="inline-flex items-center gap-2 bg-[#4F6EF7] text-white text-sm font-semibold px-6 py-3 rounded-xl hover:bg-[#3B5BDB] transition-all hover:scale-105 shadow-lg shadow-[#4F6EF7]/30"
+            className="inline-flex items-center gap-2 bg-[#4F6EF7] text-white text-sm font-semibold ps-6 pe-[22px] py-3 rounded-xl hover:bg-[#3B5BDB] transition-all hover:scale-105 shadow-lg shadow-[#4F6EF7]/30"
           >
             View My Work
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-              <path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
           </a>
           <a
